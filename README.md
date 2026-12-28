@@ -12,7 +12,7 @@ Vector embeddings capture semantic meaning from your data. Recent research shows
 
 A production-ready RAG chatbot with end-to-end encrypted vector search. Upload documents, ask questions, and see the difference between plaintext and encrypted vectors.
 
-- Single-node CyborgDB service with an on-disk encrypted index — no external database required
+- Embedded CyborgDB with an on-disk encrypted index — no external database required
 - Vector, BM25 keyword, and hybrid retrieval modes, with a side-by-side comparison of what each one finds
 - OpenAI integration for LLM responses (an [NVIDIA NIM variant](./encrypted-rag/encrypted-rag-chatbot-nim.ipynb) keeps the LLM on-prem too)
 - Gradio web interface
