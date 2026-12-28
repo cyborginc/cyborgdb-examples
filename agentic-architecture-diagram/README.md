@@ -126,5 +126,5 @@ src="https://px.ads.linkedin.com/collect/?pid=YOUR_PARTNER_ID&fmt=gif" />
 
 To update the diagram (new content, design tweaks):
 1. Edit `src/App.js`
-2. `git push` — Netlify auto-redeploys in ~90 seconds
+2. `git push` — Vercel auto-redeploys in ~90 seconds
 3. Webflow iframe pulls the latest automatically — no Webflow republish needed
